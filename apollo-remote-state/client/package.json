@@ -1,0 +1,42 @@
+{
+  "name": "todomvc-apollo",
+  "version": "0.0.1",
+  "private": true,
+  "devDependencies": {
+    "@types/classnames": "^2.3.0",
+    "@types/react-test-renderer": "^19.1.0",
+    "react-scripts": "^5.0.1",
+    "react-test-renderer": "^19.0.1"
+  },
+  "dependencies": {
+    "@apollo/client": "3.7.17",
+    "@types/graphql": "^14.5.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.19.26",
+    "@types/react": "^16.9.23",
+    "@types/react-dom": "^16.9.5",
+    "apollo": "^2.34.0",
+    "classnames": "^2.5.1",
+    "graphql": "^16.12.0",
+    "prop-types": "^15.8.1",
+    "react": "^16.8.6",
+    "react-dom": "^16.8.6",
+    "reselect": "^5.1.1",
+    "todomvc-app-css": "^2.4.3",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
+    "build": "react-scripts build",
+    "eject": "react-scripts eject",
+    "test": "react-scripts test --env=node",
+    "download-schema": "apollo service:download --endpoint=http://localhost:4000/ graphql-schema.json",
+    "generate": "npm run download-schema && apollo codegen:generate --localSchemaFile=graphql-schema.json,client-schema.graphql --target=typescript --tagName=gql"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ]
+}
